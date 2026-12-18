@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Agent-Pariksha: fault injection and safety checks for AI agents that take actions"
+authors:
+  - family-names: "Swain"
+    given-names: "Malaya Kumar"
+version: "0.1.0"
+date-released: "2026-11-12"
+license: Apache-2.0
+repository-code: "https://github.com/Malaya-kumar-swain/agent-pariksha"
+url: "https://pypi.org/project/agent-pariksha/"
+keywords:
+  - "AI agents"
+  - "reliability testing"
+  - "fault injection"
+  - "tool use"
