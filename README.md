@@ -95,6 +95,10 @@ pariksha/
 tests/          12 tests
 ```
 
+## Author
+
+Built by **Malaya Kumar Swain**, Senior Technical Manager (AI) in Bengaluru, working on agentic and voice AI and Responsible AI. · [Website](https://malayakumarswain.com) · [LinkedIn](https://www.linkedin.com/in/malayakumarswain)
+
 ## Licence
 
-Apache 2.0. Built by [Malaya Kumar Swain](https://github.com/Malaya-kumar-swain). Views and code are my own.
+Apache 2.0. Views and code are my own.
